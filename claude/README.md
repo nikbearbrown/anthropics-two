@@ -20,3 +20,4 @@ Nothing is rendered or published from here; MP3/MP4 files are never committed.
 | 3 | While You Were Away: Scheduled Tasks | [prompt](film-03-while-you-were-away-scheduled-tasks/CLAUDE-CODE-PROMPT.md) | 16 beats (3m41s actual), 14 scenes, QC clean |
 | 4 | Tag Claude In: Right Where You Already Work | [prompt](film-04-tag-claude-in-right-where-you-already-work/CLAUDE-CODE-PROMPT.md) | 16 beats (3m30s actual), 14 scenes, QC clean |
 | 5 | The Verification Loop: Check, Don't Trust | [prompt](film-05-the-verification-loop/CLAUDE-CODE-PROMPT.md) | 16 beats (3m28s actual), 14 scenes, QC clean |
+| 6 | Write It Down: CLAUDE.md | [prompt](film-06-write-it-down-claude-md/CLAUDE-CODE-PROMPT.md) | 16 beats (4m22s actual), 14 scenes, QC clean |
