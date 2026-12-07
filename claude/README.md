@@ -22,3 +22,4 @@ Nothing is rendered or published from here; MP3/MP4 files are never committed.
 | 5 | The Verification Loop: Check, Don't Trust | [prompt](film-05-the-verification-loop/CLAUDE-CODE-PROMPT.md) | 16 beats (3m28s actual), 14 scenes, QC clean |
 | 6 | Write It Down: CLAUDE.md | [prompt](film-06-write-it-down-claude-md/CLAUDE-CODE-PROMPT.md) | 16 beats (4m22s actual), 14 scenes, QC clean |
 | 7 | A Year of Claude Code | [prompt](film-07-a-year-of-claude-code/CLAUDE-CODE-PROMPT.md) | 16 beats (4m11s actual), 14 scenes, QC clean |
+| 8 | Agents That Remember (and Dream) | [prompt](film-08-agents-that-remember-and-dream/CLAUDE-CODE-PROMPT.md) | 16 beats (4m10s actual), 14 scenes, QC clean |
